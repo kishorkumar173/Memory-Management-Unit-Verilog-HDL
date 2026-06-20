@@ -1,0 +1,6 @@
+*.vcd
+*.out
+*.log
+*.jou
+*.str
+*.tmp
